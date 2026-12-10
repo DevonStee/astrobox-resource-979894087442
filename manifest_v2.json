@@ -97,6 +97,12 @@
     }
   },
   "ext": {
+    "i18n": {
+      "en": {
+        "name": "ASCII ASCII LEDGER",
+        "description": "## What's new\n\n- Added **Xiaomi Smart Band 9** and **REDMI Watch 5**\n\n## Supported devices\n\n- Xiaomi Smart Band 10 / 11 (incl. NFC)\n- Xiaomi Smart Band 9\n- Xiaomi Smart Band 9 Pro / 10 Pro\n- REDMI Watch 5 / 6\n\n## Description\n\nASCII LEDGER — ASCII-art ledger face, amber digits\n\nMonospace characters form big digits, with ledger-style readouts for date, steps, heart rate, temperature and battery; the highlighted row moves down every 10 seconds\n\nFeel free to follow me on Xiaohongshu (RedNote) @叫我Brin就好. I'll mainly update resources on the AstroBox platform\n\nPaid face resources will be updated later through the Afdian platform built into AstroBox\n\nUpdate: added a REDMI Watch 6 version"
+      }
+    },
     "enableAstroBoxCreatorFeatures": true
   }
 }
