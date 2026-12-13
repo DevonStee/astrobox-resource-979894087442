@@ -101,6 +101,10 @@
       "en": {
         "name": "ASCII ASCII LEDGER",
         "description": "## What's new\n\n- Added **Xiaomi Smart Band 9** and **REDMI Watch 5**\n\n## Supported devices\n\n- Xiaomi Smart Band 10 / 11 (incl. NFC)\n- Xiaomi Smart Band 9\n- Xiaomi Smart Band 9 Pro / 10 Pro\n- REDMI Watch 5 / 6\n\n## Description\n\nASCII LEDGER — ASCII-art ledger face, amber digits\n\nMonospace characters form big digits, with ledger-style readouts for date, steps, heart rate, temperature and battery; the highlighted row moves down every 10 seconds\n\nFeel free to follow me on Xiaohongshu (RedNote) @叫我Brin就好. I'll mainly update resources on the AstroBox platform\n\nPaid face resources will be updated later through the Afdian platform built into AstroBox\n\nUpdate: added a REDMI Watch 6 version"
+      },
+      "ja": {
+        "name": "アスキーアート ASCII LEDGER",
+        "description": "## 今回の更新\n\n- **Xiaomi Smart Band 9**、**REDMI Watch 5** を追加\n\n## 対応デバイス\n\n- Xiaomi Smart Band 10 / 11（NFC版含む）\n- Xiaomi Smart Band 9\n- Xiaomi Smart Band 9 Pro / 10 Pro\n- REDMI Watch 5 / 6\n\n## 説明\n\nASCII LEDGER — アスキーアートの帳簿文字盤、琥珀色の数字\n\n等幅文字で大きな数字を組み、帳簿のような形式で日付・歩数・心拍数・温度・バッテリーを表示します。ハイライト行は 10 秒ごとに一行下へ移ります\n\n小紅書（RedNote）で @叫我Brin就好 をフォローしてもらえると嬉しいです。リソースは主に AstroBox で更新していきます\n\n今後、有料文字盤のリソースは AstroBox に組み込まれた Afdian を通じて更新していきます\n\n更新：REDMI Watch 6 版を追加しました"
       }
     },
     "enableAstroBoxCreatorFeatures": true
